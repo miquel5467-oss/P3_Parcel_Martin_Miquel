@@ -1,0 +1,7 @@
+{
+    "pluguins": {
+        "posthtml-include": {
+            "root": "./src"
+        }
+    }
+}

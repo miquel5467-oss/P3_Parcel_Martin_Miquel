@@ -1,0 +1,24 @@
+{
+  "name": "p3_parcel_martin_miquel",
+  "version": "1.0.0",
+  "description": "",
+  "source": "src/*.html",
+  "scripts": {
+    "clean": "rimraf dist .parcel-cache",
+    "parcel:dev": "parcel",
+    "parcel:build": "parcel build",
+    "start": "npm-run-all clean parcel:dev",
+    "build": "npm-run-all clean parcel:build"
+  },
+  "browserlist": "since 2016",
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "npm-run-all": "^4.1.5",
+    "parcel": "^2.16.4",
+    "posthtml-include": "^2.0.1",
+    "rimraf": "^6.1.4"
+  }
+}
