@@ -1,5 +1,5 @@
 {
-    "pluguins": {
+    "plugins": {
         "posthtml-include": {
             "root": "./src"
         }
