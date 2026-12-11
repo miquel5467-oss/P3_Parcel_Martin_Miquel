@@ -22,5 +22,9 @@
     "posthtml-include": "^2.0.1",
     "rimraf": "^6.1.4",
     "sass": "^1.108.2"
+  },
+  "dependencies": {
+    "@fontsource/cormorant-garamond": "^5.3.1",
+    "@fontsource/inter": "^5.3.1"
   }
 }
