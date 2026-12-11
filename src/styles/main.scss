@@ -1,4 +1,3 @@
-
 $mares: #f6efe3;
 $mar: #1d5e63;
 $mar-fosc: #123f43;
@@ -13,20 +12,18 @@ $text: "Inter", Arial, sans-serif;
 $alt-header: 76px;
 $mobil: 720px;
 
-
 $fons: (
   migjorn: 'zona-migjorn.jpg',
   tramuntana: 'zona-serra-tramuntana.jpg',
-  llevant: 'zona-llevant.jpg'
+  llevant: 'zona-llevant.jpg',
+  cova: 'hero-cueva-01.jpg'
 );
-
 
 @mixin vidre($color: $crema, $opacitat: 0.66) {
   background: rgba($color, $opacitat);
   -webkit-backdrop-filter: blur(18px) saturate(150%);
   backdrop-filter: blur(18px) saturate(150%);
 }
-
 
 *, *::before, *::after { box-sizing: border-box; min-width: 0; }
 
@@ -65,7 +62,6 @@ h1, h2, h3 {
   margin-bottom: 0.8rem;
 }
 
-
 .fons-fix {
   position: fixed;
   top: 0; left: 0;
@@ -79,6 +75,12 @@ h1, h2, h3 {
   .fons-fix--#{$nom} { background-image: url('../img/#{$img}'); }
 }
 
+.fons-fix--fosc::after {
+  content: "";
+  position: absolute;
+  top: 0; right: 0; bottom: 0; left: 0;
+  background: rgba(0, 0, 0, 0.35);
+}
 
 .site-header {
   position: fixed;
@@ -89,7 +91,6 @@ h1, h2, h3 {
   box-shadow: 0 2px 14px rgba(0, 0, 0, 0.18);
   transition: background-color 0.45s ease, box-shadow 0.45s ease;
 
-  
   .te-hero &:not(.is-scrolled) {
     background-color: transparent;
     box-shadow: none;
@@ -139,7 +140,6 @@ h1, h2, h3 {
   }
 }
 
-
 .hero {
   position: relative;
   min-height: 100vh;
@@ -187,8 +187,9 @@ h1, h2, h3 {
 
     &:hover, &:focus-visible { background-color: $or-clar; color: $tinta; }
   }
-}
 
+  &--zona { min-height: 78vh; }
+}
 
 .btn {
   display: inline-block;
@@ -213,7 +214,6 @@ h1, h2, h3 {
     &:hover, &:focus-visible { background-color: $crema; border-color: $crema; color: $tinta; }
   }
 }
-
 
 .vidre {
   @include vidre;
@@ -241,9 +241,9 @@ h1, h2, h3 {
 
 .wrap.vidre { max-width: calc(1200px - 2.5rem); }
 
-
 .seccio { padding: clamp(3rem, 7vw, 6rem) 0; }
 .seccio--pagina { padding-top: calc(#{$alt-header} + 3rem); }
+.seccio--estreta { padding: 2rem 0; }
 
 .titol-seccio { font-size: clamp(2.2rem, 5vw, 3.3rem); color: $mar-fosc; margin-bottom: 1.8rem; }
 
@@ -269,7 +269,6 @@ h1, h2, h3 {
   span { font-size: 0.85rem; color: $tinta-suau; }
 }
 
-
 .passos {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
@@ -279,7 +278,6 @@ h1, h2, h3 {
   h3 { font-size: 1.9rem; color: $mar; margin-bottom: 0.5rem; }
   p { color: $tinta-suau; margin: 0; }
 }
-
 
 .galeria {
   list-style: none;
@@ -322,8 +320,6 @@ h1, h2, h3 {
   p { max-width: 34rem; margin: 0 auto; }
 }
 
-
-
 .selector { display: grid; gap: 1.5rem; align-items: stretch; }
 
 .vidre--mapa { padding: 1rem; }
@@ -331,7 +327,6 @@ h1, h2, h3 {
 .mapa { height: clamp(240px, 62vw, 560px); }
 
 .font-dades { margin: 0.5rem 0 0; font-size: 0.75rem; color: $tinta-suau; text-align: right; }
-
 
 .leaflet-container { background: transparent !important; font-family: $text; cursor: pointer; }
 .leaflet-interactive { cursor: pointer; }
@@ -363,6 +358,53 @@ h1, h2, h3 {
   li span { display: block; color: $or; font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; }
 }
 
+.relat {
+  p { color: $tinta-suau; font-size: 1.05rem; margin: 0 0 1.2rem; break-inside: avoid; }
+  p:last-child { margin-bottom: 0; }
+
+  p:first-child::first-letter {
+    font-family: $titol;
+    font-size: 3.6rem;
+    float: left;
+    line-height: 0.85;
+    padding: 0.35rem 0.6rem 0 0;
+    color: $mar;
+  }
+}
+
+.menu {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 1.6rem;
+
+  figure { margin: 0; }
+  img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border: 6px solid $crema; }
+  figcaption { padding-top: 1rem; }
+  .tipus { display: block; color: $or-clar; font-size: 0.75rem; letter-spacing: 0.16em; text-transform: uppercase; margin-bottom: 0.3rem; }
+  .plat { font-family: $titol; font-size: 1.45rem; line-height: 1.2; }
+}
+
+.video {
+  aspect-ratio: 16 / 9;
+
+  iframe { display: block; width: 100%; height: 100%; border: 0; }
+}
+
+.tornar { text-align: center; margin-top: 3rem; }
+
+.site-footer {
+  @include vidre($mar-fosc, 0.9);
+  color: $crema-suau;
+  padding: 3rem 1.25rem;
+  text-align: center;
+  font-size: 0.9rem;
+
+  img { width: 64px; margin: 0 auto 0.8rem; }
+  p { margin: 0.25rem 0; }
+  a { color: $or-clar; }
+}
 
 @media (min-width: 560px) {
   .galeria { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -376,8 +418,9 @@ h1, h2, h3 {
   }
 
   .historia { grid-template-columns: 1.1fr 0.9fr; gap: 4rem; }
-
   .selector { grid-template-columns: 1.6fr 1fr; }
+  .relat { columns: 2; column-gap: 3rem; }
+  .menu { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 
 @media (min-width: 960px) {

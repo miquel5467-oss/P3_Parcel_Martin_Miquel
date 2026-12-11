@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Palma · COVA</title>
+  <meta name="description" content="Menú de Palma: carpaccio de gamba vermella, arròs melós de marisc i ensaïmada amb gelat d'ametlla.">
+  <link rel="stylesheet" href="styles/main.scss">
+</head>
+<body class="te-hero">
+  <div class="fons-fix fons-fix--cova fons-fix--fosc" aria-hidden="true"></div>
+
+  <include src="partials/header.html" locals='{"actual": "menus"}'></include>
+
+  <main>
+    <section class="hero hero--zona">
+      <img class="hero__img" src="img/zona-palma.jpg" alt="La Seu i el port de Palma al capvespre, amb barques al moll">
+      <div class="wrap hero__text">
+        <span class="etiqueta">Menú 1 de 6</span>
+        <h1>Palma</h1>
+        <p>La ciutat que mira al mar</p>
+      </div>
+    </section>
+
+    <section class="seccio">
+      <div class="wrap vidre relat">
+        <p>Palma és el port on desembarca tot allò que arriba a l'illa i d'on surt tot allò que l'illa ofereix. Entre la Seu i la Llotja, el mercat de l'Olivar i les barques del moll, la cuina de la ciutat s'ha fet sempre a mig camí entre la terra i el mar.</p>
+        <p>El menú de Palma comença amb la gamba vermella de Sóller, el producte més preuat de la costa nord, servida crua perquè el seu sabor parli tot sol. Segueix amb un arròs melós de peix i marisc de llotja, el plat de diumenge de moltes famílies palmesanes.</p>
+        <p>Acabam amb l'ensaïmada, el dolç que identifica Mallorca arreu del món, caramel·litzada i acompanyada d'un gelat d'ametlla de l'illa. Un menú pensat per començar el viatge per les sis zones des del seu punt de partida natural.</p>
+      </div>
+    </section>
+
+    <section class="seccio seccio--estreta">
+      <div class="wrap vidre vidre--fosc">
+        <span class="etiqueta">El menú</span>
+        <h2 class="titol-seccio">Entrant, principal i postres</h2>
+        <ul class="menu">
+          <li><figure><img src="img/plato-palma-gamba-01.jpg" alt="Carpaccio de gamba vermella de Sóller" loading="lazy"><figcaption><span class="tipus">Entrant</span><span class="plat">Carpaccio de gamba vermella de Sóller</span></figcaption></figure></li>
+          <li><figure><img src="img/plato-palma-arros-01.jpg" alt="Arròs melós de marisc i peix de llotja" loading="lazy"><figcaption><span class="tipus">Principal</span><span class="plat">Arròs melós de marisc i peix de llotja</span></figcaption></figure></li>
+          <li><figure><img src="img/plato-palma-postre-01.jpg" alt="Ensaïmada caramel·litzada amb gelat d'ametlla" loading="lazy"><figcaption><span class="tipus">Postres</span><span class="plat">Ensaïmada caramel·litzada amb gelat d'ametlla</span></figcaption></figure></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="seccio">
+      <div class="wrap vidre">
+        <span class="etiqueta">Vídeo</span>
+        <h2 class="titol-seccio">Descobreix Palma</h2>
+        <div class="video">
+          <iframe src="https://www.youtube-nocookie.com/embed/ZxBa_Ea_UYE" title="Vídeo de Palma" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
+        </div>
+      </div>
+      <div class="tornar"><a class="btn btn--ple" href="categoria.html">Tornar al mapa</a></div>
+    </section>
+  </main>
+
+  <include src="partials/footer.html"></include>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
+
