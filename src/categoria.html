@@ -14,10 +14,29 @@
 
   <main>
     <section class="seccio seccio--pagina">
-      <div class="wrap vidre vidre--capcalera">
-        <span class="etiqueta">Sis zones, sis menús</span>
-        <h1 class="titol-seccio">Tria una zona de Mallorca</h1>
-        <p>Cada zona de l'illa té el seu menú, fet amb el producte que hi neix. Tria'n una per descobrir-ne els plats.</p>
+      <div class="wrap">
+        <div class="vidre vidre--capcalera">
+          <span class="etiqueta">Sis zones, sis menús</span>
+          <h1 class="titol-seccio">Tria una zona de Mallorca</h1>
+          <p>Passa el ratolí per sobre del mapa per veure el menú de cada zona i fes-hi clic per entrar-hi.</p>
+        </div>
+
+        <div class="selector">
+          <div class="vidre vidre--mapa">
+            <div id="mapa" class="mapa" role="img" aria-label="Mapa de Mallorca dividit en sis zones gastronòmiques"></div>
+            <p class="font-dades">Límits de les zones: IGN, llicència CC BY 4.0</p>
+          </div>
+
+          <aside class="panell vidre" aria-live="polite">
+            <img id="panell-img" src="img/zona-palma.jpg" alt="Paisatge de Palma">
+            <div class="panell__cos">
+              <span class="etiqueta">Menú de la zona</span>
+              <h2 id="panell-nom">Palma</h2>
+              <ul id="panell-plats"></ul>
+              <a id="panell-enllac" class="btn" href="#">Veure el menú</a>
+            </div>
+          </aside>
+        </div>
       </div>
     </section>
   </main>
@@ -25,7 +44,7 @@
   <include src="partials/footer.html"></include>
 
   <script type="module" src="js/main.js"></script>
+  <script type="module" src="js/mapa.js"></script>
 </body>
 </html>
-
 

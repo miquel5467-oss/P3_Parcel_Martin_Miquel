@@ -233,6 +233,8 @@ h1, h2, h3 {
 }
 
 .vidre--capcalera {
+  margin-bottom: 1.5rem;
+
   .titol-seccio { margin: 0; }
   p { margin: 0.6rem 0 0; color: $tinta-suau; max-width: 40rem; }
 }
@@ -321,16 +323,44 @@ h1, h2, h3 {
 }
 
 
-.site-footer {
-  @include vidre($mar-fosc, 0.9);
-  color: $crema-suau;
-  padding: 3rem 1.25rem;
-  text-align: center;
-  font-size: 0.9rem;
 
-  img { width: 64px; margin: 0 auto 0.8rem; }
-  p { margin: 0.25rem 0; }
-  a { color: $or-clar; }
+.selector { display: grid; gap: 1.5rem; align-items: stretch; }
+
+.vidre--mapa { padding: 1rem; }
+
+.mapa { height: clamp(240px, 62vw, 560px); }
+
+.font-dades { margin: 0.5rem 0 0; font-size: 0.75rem; color: $tinta-suau; text-align: right; }
+
+
+.leaflet-container { background: transparent !important; font-family: $text; cursor: pointer; }
+.leaflet-interactive { cursor: pointer; }
+.leaflet-interactive:focus, .leaflet-container path:focus { outline: none; }
+
+.leaflet-tooltip.etiqueta-zona {
+  background: $mar-fosc;
+  color: $crema;
+  border: 1px solid $or-clar;
+  border-radius: 0;
+  font-family: $titol;
+  font-size: 1.15rem;
+  padding: 0.3rem 0.8rem;
+  box-shadow: none;
+
+  &::before { display: none; }
+}
+
+.panell {
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+
+  img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+  &__cos { padding: 1.4rem 1.5rem 1.6rem; }
+  h2 { font-size: 2rem; margin-bottom: 0.6rem; color: $mar-fosc; }
+  ul { list-style: none; margin: 0 0 0.6rem; padding: 0; }
+  li { padding: 0.45rem 0; border-bottom: 1px solid rgba($tinta, 0.1); font-size: 0.95rem; color: $tinta-suau; }
+  li span { display: block; color: $or; font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; }
 }
 
 
@@ -346,6 +376,8 @@ h1, h2, h3 {
   }
 
   .historia { grid-template-columns: 1.1fr 0.9fr; gap: 4rem; }
+
+  .selector { grid-template-columns: 1.6fr 1fr; }
 }
 
 @media (min-width: 960px) {
