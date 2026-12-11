@@ -26,5 +26,9 @@
   "dependencies": {
     "@fontsource/cormorant-garamond": "^5.3.1",
     "@fontsource/inter": "^5.3.1"
+  },
+  "overrides": {
+    "@swc/core": "1.16.2"
   }
 }
+
