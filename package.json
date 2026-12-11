@@ -10,7 +10,7 @@
     "start": "npm-run-all clean parcel:dev",
     "build": "npm-run-all clean parcel:build"
   },
-  "browserlist": "since 2016",
+  "browserslist": "since 2016",
   "keywords": [],
   "author": "",
   "license": "ISC",
