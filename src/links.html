@@ -9,18 +9,7 @@
 </head>
 <body>
 
-  <header class="site-header" id="site-header">
-    <nav class="nav" aria-label="Navegació principal">
-      <a class="nav__logo" href="index.html">
-        <img src="img/logo-cova-linia-clar.png" alt="COVA, inici" width="56" height="56">
-      </a>
-      <ul class="nav__links">
-        <li><a href="index.html">Inici</a></li>
-        <li><a href="categoria.html">Menús</a></li>
-        <li><a href="links.html" aria-current="page">Crèdits</a></li>
-      </ul>
-    </nav>
-  </header>
+  <include src="partials/header.html" locals='{"actual": "credits"}'></include>
 
   <main>
     <section class="seccio seccio--pagina">
@@ -30,12 +19,8 @@
     </section>
   </main>
 
-  <footer class="site-footer">
-    <img src="img/logo-cova-linia-or.png" alt="" width="64" height="64">
-    <p>COVA · Gastronomia Mallorquina</p>
-    <p>Projecte P3 LMSGI · Miquel Martín Company · 2026</p>
-    <p><a href="links.html">Enllaços, crèdits i usos d'IA</a></p>
-  </footer>
+  <include src="partials/footer.html"></include>
 
 </body>
 </html>
+
