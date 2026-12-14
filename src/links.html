@@ -14,10 +14,77 @@
 
   <main>
     <section class="seccio seccio--pagina">
-      <div class="wrap vidre vidre--capcalera">
-        <span class="etiqueta">Documentació del projecte</span>
-        <h1 class="titol-seccio">Enllaços, crèdits i usos d'IA</h1>
-        <p>Fonts del contingut, llicències de les imatges i dades, dependències utilitzades i eines d'IA emprades.</p>
+      <div class="wrap">
+        <div class="vidre vidre--capcalera">
+          <span class="etiqueta">Documentació del projecte</span>
+          <h1 class="titol-seccio">Enllaços, crèdits i usos d'IA</h1>
+          <p>Fonts del contingut, llicències de les dades i les tipografies, dependències utilitzades i eines d'IA emprades.</p>
+        </div>
+
+        <div class="credits">
+          <section class="vidre">
+            <h2>Usos d'intel·ligència artificial</h2>
+            <ul>
+              <li>Les fotografies de la cova, dels paisatges de les sis zones i dels plats s'han generat amb eines d'IA generativa d'imatges (Gemini).</li>
+              <li>El logotip de COVA s'ha generat amb IA (Gemini).</li>
+              <li>Els textos de la portada i de les pàgines de cada zona s'han redactat amb l'ajuda de Claude (Anthropic).</li>
+              <li>Claude (Anthropic) també s'ha emprat com a assistent per planificar el projecte i resoldre dubtes durant el desenvolupament.</li>
+            </ul>
+          </section>
+
+          <section class="vidre">
+            <h2>Vídeos de YouTube</h2>
+            <ul>
+              <li>Palma: <a href="https://www.youtube.com/watch?v=ZxBa_Ea_UYE">Palma de Mallorca, Spain. City drone video in 4k</a>, de CitiesAndTowns.</li>
+              <li>Serra de Tramuntana: <a href="https://www.youtube.com/watch?v=JUbfQYMyuZg">Mallorca Mountains 4K, Gorg Blau</a>, de Sunset Patrol.</li>
+              <li>Raiguer: <a href="https://www.youtube.com/watch?v=g6ETfy8pHns">Alcudia Drone 4K</a>, de Peter Bell in Travel.</li>
+              <li>Es Pla de Mallorca: <a href="https://www.youtube.com/watch?v=atEiSWgE2H8">Discover Sineu Mallorca</a>, de Loving Life Mallorca.</li>
+              <li>Migjorn: <a href="https://www.youtube.com/watch?v=H84ZobVdID4">Video en 4k con drone Playa de Es Trenc (Campos), Mallorca</a>.</li>
+              <li>Llevant: <a href="https://www.youtube.com/watch?v=_xOgT2FCgo8">Mallorca Destinations 4K, Cala Ratjada</a>, de Sunset Patrol.</li>
+            </ul>
+          </section>
+
+          <section class="vidre">
+            <h2>Dades del mapa</h2>
+            <p>Els límits de les sis zones s'han fet agrupant els límits municipals de Mallorca.</p>
+            <ul>
+              <li>Límits municipals: <a href="https://www.ign.es">Instituto Geográfico Nacional (IGN)</a>, llicència <a href="https://creativecommons.org/licenses/by/4.0/deed.ca">CC BY 4.0</a>.</li>
+              <li>Obtinguts a través del paquet <a href="https://github.com/martgnz/es-atlas">es-atlas</a>.</li>
+            </ul>
+          </section>
+
+          <section class="vidre">
+            <h2>Tipografies</h2>
+            <ul>
+              <li><a href="https://fontsource.org/fonts/cormorant-garamond">Cormorant Garamond</a>, llicència SIL Open Font License 1.1.</li>
+              <li><a href="https://fontsource.org/fonts/inter">Inter</a>, llicència SIL Open Font License 1.1.</li>
+              <li>Instal·lades amb els paquets de npm de <a href="https://fontsource.org">Fontsource</a>.</li>
+            </ul>
+          </section>
+
+          <section class="vidre">
+            <h2>Dependències i eines</h2>
+            <ul>
+              <li><a href="https://parceljs.org">Parcel</a>: empaquetador per als entorns de desenvolupament i producció.</li>
+              <li><a href="https://sass-lang.com">Sass</a>: preprocessador de CSS.</li>
+              <li><a href="https://github.com/posthtml/posthtml-include">posthtml-include</a>: capçalera i peu comuns a totes les pàgines.</li>
+              <li><a href="https://leafletjs.com">Leaflet</a>: mapa interactiu de les zones, llicència BSD-2-Clause.</li>
+              <li><a href="https://www.npmjs.com/package/rimraf">rimraf</a> i <a href="https://www.npmjs.com/package/npm-run-all">npm-run-all</a>: scripts de neteja i execució.</li>
+              <li>Publicat a <a href="https://www.cloudflare.com">Cloudflare</a> amb desplegament continu des de GitHub.</li>
+            </ul>
+          </section>
+
+          <section class="vidre">
+            <h2>Documentació consultada</h2>
+            <ul>
+              <li><a href="https://parceljs.org/languages/html/">Parcel: HTML i PostHTML</a></li>
+              <li><a href="https://sass-lang.com/documentation/at-rules/mixin/">Sass: @mixin</a> i <a href="https://sass-lang.com/documentation/at-rules/control/each/">@each</a></li>
+              <li><a href="https://leafletjs.com/examples/choropleth/">Leaflet: mapa per zones amb GeoJSON</a></li>
+              <li><a href="https://developer.mozilla.org/ca/docs/Web/CSS/backdrop-filter">MDN: backdrop-filter</a></li>
+              <li><a href="https://www.w3schools.com/js/js_htmldom.asp">W3Schools: JavaScript HTML DOM</a></li>
+            </ul>
+          </section>
+        </div>
       </div>
     </section>
   </main>
@@ -27,4 +94,3 @@
   <script type="module" src="js/main.js"></script>
 </body>
 </html>
-
