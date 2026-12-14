@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Llevant · COVA</title>
+  <meta name="description" content="Menú de Llevant: carpaccio de cigala de Cala Rajada, llom de xai amb carxofes i menjar blanc d'ametlla.">
+  <link rel="stylesheet" href="styles/main.scss">
+</head>
+<body class="te-hero">
+  <div class="fons-fix fons-fix--cova fons-fix--fosc" aria-hidden="true"></div>
+
+  <include src="partials/header.html" locals='{"actual": "menus"}'></include>
+
+  <main>
+    <section class="hero hero--zona">
+      <img class="hero__img" src="img/zona-llevant.jpg" alt="Torre de defensa sobre els penya-segats de la costa de Llevant">
+      <div class="wrap hero__text">
+        <span class="etiqueta">Menú 6 de 6</span>
+        <h1>Llevant</h1>
+        <p>On surt el sol de Mallorca</p>
+      </div>
+    </section>
+
+    <section class="seccio">
+      <div class="wrap vidre relat">
+        <p>Llevant és l'extrem oriental de l'illa, d'Artà fins a Manacor: muntanyes baixes, torres de defensa i una costa plena de cales on el sol surt abans que enlloc més de Mallorca.</p>
+        <p>El menú comença amb un carpaccio de cigala de Cala Rajada amb fonoll marí, una planta que creix a les roques arran de mar. El principal és un llom de xai de pastura costanera al forn amb carxofes, dos productes que defineixen la cuina de la zona.</p>
+        <p>Les postres són un menjar blanc d'ametlla amb aroma de flor de taronger, una recepta antiga que es feia per a les festes. És el menú que tanca el viatge, just allà on comença el dia.</p>
+      </div>
+    </section>
+
+    <section class="seccio seccio--estreta">
+      <div class="wrap vidre vidre--fosc">
+        <span class="etiqueta">El menú</span>
+        <h2 class="titol-seccio">Entrant, principal i postres</h2>
+        <ul class="menu">
+          <li><figure><img src="img/plato-llevant-cigala-01.jpg" alt="Carpaccio de cigala de Cala Rajada amb fonoll marí" loading="lazy"><figcaption><span class="tipus">Entrant</span><span class="plat">Carpaccio de cigala de Cala Rajada amb fonoll marí</span></figcaption></figure></li>
+          <li><figure><img src="img/plato-llevant-xai-01.jpg" alt="Llom de xai de pastura costanera amb carxofes" loading="lazy"><figcaption><span class="tipus">Principal</span><span class="plat">Llom de xai de pastura costanera amb carxofes</span></figcaption></figure></li>
+          <li><figure><img src="img/plato-llevant-menjar-blanc-01.jpg" alt="Menjar blanc d'ametlla amb flor de taronger" loading="lazy"><figcaption><span class="tipus">Postres</span><span class="plat">Menjar blanc d'ametlla amb flor de taronger</span></figcaption></figure></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="seccio">
+      <div class="wrap vidre">
+        <span class="etiqueta">Vídeo</span>
+        <h2 class="titol-seccio">Descobreix Llevant</h2>
+        <div class="video">
+          <iframe src="https://www.youtube-nocookie.com/embed/_xOgT2FCgo8" title="Vídeo de Cala Rajada, a Llevant" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
+        </div>
+      </div>
+      <div class="tornar"><a class="btn btn--ple" href="categoria.html">Tornar al mapa</a></div>
+    </section>
+  </main>
+
+  <include src="partials/footer.html"></include>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

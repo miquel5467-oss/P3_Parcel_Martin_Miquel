@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Es Pla de Mallorca · COVA</title>
+  <meta name="description" content="Menú d'Es Pla de Mallorca: bunyol de patata de sa Pobla, arròs brut amb esclata-sangs i albercoc de Porreres.">
+  <link rel="stylesheet" href="styles/main.scss">
+</head>
+<body class="te-hero">
+  <div class="fons-fix fons-fix--cova fons-fix--fosc" aria-hidden="true"></div>
+
+  <include src="partials/header.html" locals='{"actual": "menus"}'></include>
+
+  <main>
+    <section class="hero hero--zona">
+      <img class="hero__img" src="img/zona-pla-de-mallorca.jpg" alt="Camps i paisatge rural d'Es Pla de Mallorca">
+      <div class="wrap hero__text">
+        <span class="etiqueta">Menú 4 de 6</span>
+        <h1>Es Pla de Mallorca</h1>
+        <p>El cor agrícola de l'illa</p>
+      </div>
+    </section>
+
+    <section class="seccio">
+      <div class="wrap vidre relat">
+        <p>Es Pla és el centre de Mallorca: una plana de camps de secà, molins de vent i pobles petits com Sineu, Petra o Sant Joan, on el ritme encara el marquen les collites i els mercats setmanals.</p>
+        <p>El menú parteix de la patata de sa Pobla, convertida en un bunyol farcit de foie gras que juga entre el que és humil i el que és festiu. El principal és un arròs brut amb esclata-sangs i caça, el plat més contundent de la cuina de l'interior.</p>
+        <p>Les postres són de Porreres i del seu albercoc, servit en diferents textures amb un gelat de llet d'ovella. Un menú que demostra que l'interior de l'illa té tant a dir com la costa.</p>
+      </div>
+    </section>
+
+    <section class="seccio seccio--estreta">
+      <div class="wrap vidre vidre--fosc">
+        <span class="etiqueta">El menú</span>
+        <h2 class="titol-seccio">Entrant, principal i postres</h2>
+        <ul class="menu">
+          <li><figure><img src="img/plato-espla-bunyol-01.jpg" alt="Bunyol de patata de sa Pobla farcit de foie gras" loading="lazy"><figcaption><span class="tipus">Entrant</span><span class="plat">Bunyol de patata de sa Pobla farcit de foie gras</span></figcaption></figure></li>
+          <li><figure><img src="img/plato-espla-arros-brut-01.jpg" alt="Arròs brut tradicional amb esclata-sangs i caça" loading="lazy"><figcaption><span class="tipus">Principal</span><span class="plat">Arròs brut tradicional amb esclata-sangs i caça</span></figcaption></figure></li>
+          <li><figure><img src="img/plato-espla-albercoc-01.jpg" alt="Textures d'albercoc de Porreres amb gelat de llet d'ovella" loading="lazy"><figcaption><span class="tipus">Postres</span><span class="plat">Textures d'albercoc de Porreres amb gelat de llet d'ovella</span></figcaption></figure></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="seccio">
+      <div class="wrap vidre">
+        <span class="etiqueta">Vídeo</span>
+        <h2 class="titol-seccio">Descobreix Es Pla</h2>
+        <div class="video">
+          <iframe src="https://www.youtube-nocookie.com/embed/atEiSWgE2H8" title="Vídeo de Sineu, a Es Pla de Mallorca" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
+        </div>
+      </div>
+      <div class="tornar"><a class="btn btn--ple" href="categoria.html">Tornar al mapa</a></div>
+    </section>
+  </main>
+
+  <include src="partials/footer.html"></include>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

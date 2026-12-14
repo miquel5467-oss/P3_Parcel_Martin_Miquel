@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Raiguer · COVA</title>
+  <meta name="description" content="Menú del Raiguer: sobrassada de porc negre amb mel, porcella rostida i gató d'ametlla.">
+  <link rel="stylesheet" href="styles/main.scss">
+</head>
+<body class="te-hero">
+  <div class="fons-fix fons-fix--cova fons-fix--fosc" aria-hidden="true"></div>
+
+  <include src="partials/header.html" locals='{"actual": "menus"}'></include>
+
+  <main>
+    <section class="hero hero--zona">
+      <img class="hero__img" src="img/zona-raiguer.jpg" alt="Paisatge del Raiguer, als peus de la Serra de Tramuntana">
+      <div class="wrap hero__text">
+        <span class="etiqueta">Menú 3 de 6</span>
+        <h1>Raiguer</h1>
+        <p>Vinyes al peu de la muntanya</p>
+      </div>
+    </section>
+
+    <section class="seccio">
+      <div class="wrap vidre relat">
+        <p>El Raiguer és la franja de terres que s'estén als peus de la Serra, de Marratxí fins a Alcúdia. Aquí la muntanya s'acaba i comencen les vinyes, els ametllers i les cases de possessió, en un paisatge que ha viscut sempre de la terra.</p>
+        <p>És terra de vi i de porc negre, la raça autòctona de Mallorca. El menú comença amb sobrassada de porc negre amb mel de romer sobre pa de xeixa, el blat antic de l'illa, i segueix amb una porcella rostida al forn amb patatons, com es fa als cellers d'Inca.</p>
+        <p>Les postres són un gató d'ametlla, el pastís més senzill i més mallorquí que hi ha, amb un gelat de canyella. Un menú per acompanyar amb un vi del Raiguer i sense cap pressa.</p>
+      </div>
+    </section>
+
+    <section class="seccio seccio--estreta">
+      <div class="wrap vidre vidre--fosc">
+        <span class="etiqueta">El menú</span>
+        <h2 class="titol-seccio">Entrant, principal i postres</h2>
+        <ul class="menu">
+          <li><figure><img src="img/plato-raiguer-sobrassada-01.jpg" alt="Sobrassada de porc negre amb mel de romer i pa de xeixa" loading="lazy"><figcaption><span class="tipus">Entrant</span><span class="plat">Sobrassada de porc negre amb mel de romer i pa de xeixa</span></figcaption></figure></li>
+          <li><figure><img src="img/plato-raiguer-porcella-01.jpg" alt="Porcella de porc negre rostida amb patatons" loading="lazy"><figcaption><span class="tipus">Principal</span><span class="plat">Porcella de porc negre rostida amb patatons</span></figcaption></figure></li>
+          <li><figure><img src="img/plato-raiguer-gato-01.jpg" alt="Gató d'ametlla amb gelat de canyella" loading="lazy"><figcaption><span class="tipus">Postres</span><span class="plat">Gató d'ametlla amb gelat de canyella</span></figcaption></figure></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="seccio">
+      <div class="wrap vidre">
+        <span class="etiqueta">Vídeo</span>
+        <h2 class="titol-seccio">Descobreix el Raiguer</h2>
+        <div class="video">
+          <iframe src="https://www.youtube-nocookie.com/embed/g6ETfy8pHns" title="Vídeo d'Alcúdia, al Raiguer" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
+        </div>
+      </div>
+      <div class="tornar"><a class="btn btn--ple" href="categoria.html">Tornar al mapa</a></div>
+    </section>
+  </main>
+
+  <include src="partials/footer.html"></include>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
